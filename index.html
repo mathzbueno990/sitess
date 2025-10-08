@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkour do Amor - Chegue ao Baú!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas" width="800" height="400"></canvas>
+        <div id="instructions">
+            <h2>Parkour do Amor</h2>
+            <p>Clique na tela para pular obstáculos. Corra até o baú no final!</p>
+            <p id="game-status">Clique para começar...</p>
+        </div>
+        <div id="chest-container" class="hidden">
+            <h2>Você chegou! Abra o baú...</h2>
+            <div id="chest" class="chest-closed">Baú do Tesouro</div>
+            <div id="letter" class="hidden">
+                <div class="letter-content">
+                    <h3>Carta para Você</h3>
+                    <p>Oi meu amor, tudo bem com voce? Math aqui<3<br>
+                    Eu nao sou muito de fazer essas coisas, mas sinto que hoje eu preciso<br>
+                    não sou bom com textinhos como eu era, mas queria falar algumas coisinhas<br>
+                    que para mim sao de muita importancia em voce saber<3</p>
+
+                    <p><strong>1 Coríntios 13:7-9</strong><br>
+                    Quem ama nunca desiste,<br>
+                    porém suporta tudo com fé, esperança<br>
+                    e paciência.</p>
+
+                    <p>Esse é um dos motivos pelo qual voce deve aguentar sem nunca desistir, suportar<br>
+                    com fé, esperança e paciencia:</p>
+
+                    <p>você não é dificil de lidar<br>
+                    voce não é fraca<br>
+                    voce não é insuficiente<br>
+                    voce não é um peso pra ninguém<br>
+                    voce nao é uma melhor amiga ruim<br>
+                    voce não é uma namorada ruim<br>
+                    voce não é uma filha ruim</p>
+
+                    <p>você é meu porto seguro, você é unica e insubstituivel, simplesmente a melhor coisa<br>
+                    que me aconteceu, voce é minha princesa, estar com voce me faz tao mas tao bem, é como<br>
+                    estar nas nuvens, eu nunca amei e nunca me senti tao amado ao seu lado, voce é linda por <br>
+                    dentro e por fora, sua personalidade é incrivel e voce é muito especial para mim.</p>
+
+                    <p><strong>Cântico dos Cânticos 4:7</strong><br>
+                    Você é toda linda, minha querida; em você não há defeito algum.</p>
+
+                    <p>A melhor decisão da minha vida foi escolher te amar, sem medo, foi com o coração inteir.<br>
+                    Foi decidir viver essa historia ao seu lado, mesmo com todos os obstaculos pelo caminho.<br>
+                    Você chegou e transformou tudo. Me trouxe paz, sorrisos sinceros e a certeza que o amor ainda<br>
+                    vale a pena. Amar voce foi, e continua sendo, a escolha mais bonita que ja fiz, e se eu pudesse voltar<br>
+                    no tempo agora, e uescolheria voce de novo, e de novo, e de novo, e batalharia por voce todos os dias<br>
+                    de novo, e de novo ,e de novo, sabe porque?</p>
+
+                    <p>Porque voce sempre foi uma garota que me mostrou firmeza, me mostrou amor, me mostrou reciprocidade<br>
+                    humildade, um coração puro e formoso, alguem que se esforça, se dedica, ama e cuida sem questionar.<br>
+                    Alguem que chorou, orou, batalhou e nao desistiu, alguem que se propos amar sem saber do futuro, apenas<br>
+                    confiou e se entregou, alguem que deu chances, alguem que nao se importou em quebrantar seu coração, para<br>
+                    reconstruir ele de forma melhor, alguem com o sorriso que cura dores, alguem que tem os olhos brilhantes,que sem <br>
+                    perceber iluminam ate a parte mais escura das almas em que voce encontra, alguem que tem uma alma maravilhosa,<br>
+                    algo insubstituivel em voce é o seu brilho. E eu sou quem é mais sortudo nessa vida, de poder enxergar de perto,<br>
+                    sou a experiencia viva do quanto voce é capaz de trazer coisas boas, pois voce que me fez viver feliz, me fez enxergar<br>
+                    beleza onde não tinha, me fez sorrir enquanto eu queria chorar, me fez rir enquanto eu estava bravo, quando eu queria desistir<br>
+                    voce me fez ter motivos para nao desistir, me fez esperar a sua proxima risada, o seu proximo assunto, me fez esperar<br>
+                    a proxima piada em que voce faria, me fez respirar mais leve, tirou um fardo enorme de mim, sendo apenas voce.<3</p>
+
+                    <p>E então? qual sua desculpa para dizer que você é alguem ruim?</p>
+
+                    <p>Nesta vida viram muitas pessoas em que vao querer te diminuir, tentar acabar com seu brilho, vao encher seu coração de empecilhos<br>
+                    para tirar a verdadeira luz em que voce tem, ate mesmos pessoas em que estão do seu lado, viram para te atacar uma hora, mas nunca duvide<br>
+                    do quanto voce é capaz, capaz de mudar o mundo com seu brilho, voce nasceu pra isso meu amor, nasceu pra ser alguem aonde o sorriso derruba<br>
+                    qualquer coisa ruim, aonde o carisma seu detona sentimentos ruins, aonde seu falar acaba com brigas, voce é assim<3 nunca desacredite disso<br>
+                    voce é preciosa aos olhos do Senhor, e aos meus, e quero que saiba que eu te amaria por mil anos, e nunca cansaria de descobrir coisas novas<br>
+                    e boas sobre voce, eu te conheco em cada versao, desde a melhor, ate a que voce esteve no seu pior momento, e em todas elas eu vi brilho em voce.<3</p>
+
+                    <p>Talvez um dia eu morrerei, nao deixarei mais meus bom dias pra voce, e talvez eu nem poderei te contar isso, mas voce me salvou de uma depressao<br>
+                    silenciosa, coloriu minha vida, isso é motivo de felicade pra ti, pois, somente com isso voce calou a boca de quem disse que voce era inutil<3<br>
+                    Espero que saiba o quanto voce é especial, e que nunca deve deixar de se amar, de se valorizar, e de acreditar em si mesma, acredite, tenha fé,<br>
+                    eu estou com voce por toda eternidade<3</p>
+
+                    <p>Eu te amo com toda a infinidade existente, meu amor sempre eterno<3</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #87CEEB, #98FB98); /* Céu para chão verde, tema parkour/natureza */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+#game-container {
+    text-align: center;
+}
+
+#game-canvas {
+    border: 3px solid #8B4513; /* Borda marrom como madeira */
+    background: #90EE90; /* Fundo verde para "grama" */
+    display: block;
+    margin: 0 auto;
+}
+
+#instructions {
+    margin: 20px 0;
+}
+
+#instructions h2 {
+    color: #FF4500; /* Laranja como Mario */
+    margin-bottom: 10px;
+}
+
+#game-status {
+    font-size: 18px;
+    color: #FF1493; /* Rosa romântico */
+    margin-top: 10px;
+}
+
+#chest-container {
+    margin-top: 20px;
+    animation: fadeIn 1s ease-in;
+}
+
+.hidden {
+    display: none;
+}
+
+.chest-closed {
+    font-size: 24px;
+    padding: 20px;
+    background: #DAA520; /* Dourado para baú */
+    border: 4px solid #8B4513;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    margin: 20px auto;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.chest-closed:hover {
+    transform: scale(1.05);
+    background: #FFD700;
+}
+
+.chest-open {
+    background: #FFD700 !important;
+    transform: rotate(10deg) scale(1.1);
+}
+
+#letter {
+    background: #FFF8DC; /* Papel antigo */
+    border: 2px solid #8B4513;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    line-height: 1.6;
+    text-align: left;
+}
+
+#letter h3 {
+    color: #FF1493;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 600px) {
+    #game-canvas { width: 100%; height: auto; }
+    #letter { font-size: 14px; padding: 10px; }
+}
